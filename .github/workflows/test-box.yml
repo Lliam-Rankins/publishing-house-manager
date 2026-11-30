@@ -17,4 +17,10 @@ jobs:
     uses: Lliam-Rankins/test-box/.github/workflows/central-test.yml@master
     with:
       enable_lint: true
+      enable_deploy: true
+      app_name: "publishing-house-manager"
+      server_domain: "_"
+      container_port: "8080"
+      health_endpoint: "/"
       test_service: "app"
+    secrets: inherit
