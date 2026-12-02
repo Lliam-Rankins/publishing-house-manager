@@ -19,7 +19,7 @@ jobs:
       enable_lint: true
       enable_deploy: true
       app_name: "publishing-house-manager"
-      server_domain: "_"
+      server_domain: "devops1.rankins.cc"
       container_port: "8080"
       health_endpoint: "/"
       test_service: "app"
