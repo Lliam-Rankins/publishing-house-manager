@@ -174,7 +174,7 @@ public class HttpUtils {
         StringBuilder sb = new StringBuilder();
         sb.append("<!DOCTYPE html>\n");
         sb.append("<html>\n<head>\n<title>").append(escapeHtml(title)).append("</title>\n</head>\n<body>\n");
-        sb.append("<h1>").append(escapeHtml(title)).append("</h1>\n");
+        sb.append("<h1 style=\"color: #2e7d32;\">").append(escapeHtml(title)).append("</h1>\n");
         sb.append("<nav>\n");
         sb.append("  <a href=\"/\">Home</a> |\n");
         sb.append("  <a href=\"/publications\">Publications</a> |\n");
